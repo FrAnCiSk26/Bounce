@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" 
+        rel="stylesheet" 
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" 
+        crossorigin="anonymous">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+        <div class="container">
+            <a class="navbar-brand" href="#">Explore India</a>
+            <button 
+                class="navbar-toggler" 
+                type="button" 
+                data-ds-toggle="collapse" 
+                data-ds-target="#navbarmenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarmenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Destinations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="bg-light py-5">
+        <div class="container text-center">
+            <h1 class="display-4">Explore The Incredible India</h1>
+            <p class="lead">Discover the beauty and culture of India and create unforgettable memories.</p>
+            <button class="btn btn-primary btn-lg">Explore Now</button>
+        </div>
+    </section>
+
+    <section class="container my-5 bg-light p-5 rounded shadow" id="destination">
+        <h2 class="text-center mb-4">Popular Destinations</h2>
+
+        <div class="row g-4">
+            <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600" 
+                    class="card-img-top" 
+                    alt="Bali">
+                <div class="card-body">
+                    <h5 class="card-title">Bali</h5>
+                    <p class="card-text">
+                        Experience beautiful beaches, lush rice terraces, ancient temples,
+                        and breathtaking sunsets in Indonesia's most famous island.
+                    </p>
+                    <a href="#" class="btn btn-primary">Explore Bali</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="thailand.jpg" 
+                    class="card-img-top" 
+                    alt="Thailand">
+                <div class="card-body">
+                    <h5 class="card-title">Thailand</h5>
+                    <p class="card-text">
+                        Discover tropical islands, vibrant street markets, delicious food,
+                        and rich cultural heritage throughout Thailand.
+                    </p>
+                    <a href="#" class="btn btn-primary">Explore Thailand</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="bangkok2.jpg" 
+                    class="card-img-top" 
+                    alt="Bangkok">
+                <div class="card-body">
+                    <h5 class="card-title">Bangkok</h5>
+                    <p class="card-text">
+                        Visit Thailand's capital city, famous for its grand palaces,
+                        floating markets, nightlife, and delicious street food.
+                    </p>
+                    <a href="#" class="btn btn-primary">Explore Bangkok</a>
+                </div>
+            </div>
+        </div>
+
+        
+    </section>
+
+    <section id="package deals" class="container my-5 bg-light p-5 rounded shadow">
+        <h1 class="text-center my-5">Package Deals</h1>
+        <div class="row g-4">
+            <div class="col md-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Standard Package</h5>
+                        <h2 class="card-title text-primary">$499</h2>
+                        <p class="card-text">3 Nights / 4 Days</p>
+                        <p class="card-text">Includes accommodation, breakfast, and sightseeing.</p>
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col md-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Premium Package</h5>
+                        <h2 class="card-title text-primary">$799</h2>
+                        <p class="card-text">5 Nights / 6 Days</p>
+                        <p class="card-text">Includes accommodation, breakfast, sightseeing, and airport transfers.</p>
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col md-4">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <h5 class="card-title">Luxury Package</h5>
+                        <h2 class="card-title text-primary">$1299</h2>
+                        <p class="card-text">7 Nights / 8 Days</p>
+                        <p class="card-text">Includes luxury accommodation, all meals, sightseeing, and airport transfers.</p>
+                        <button class="btn btn-primary">Book Now</button>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section>
+        <div class="container my-5 bg-light p-5 rounded shadow">
+            <div class="text-center mb-4">
+                <h2>Enquiry Form</h2>
+            </div>
+            <form class="row g-3">
+                <div class="col-md-6">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Enter your name">
+                </div>
+                <div class="col-md-6">
+                    <label for="email" class="form-label">Email address</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email">
+                </div>
+                <div class="col-md-12">
+                    <label for="phone" class="form-label">Phone Number</label>
+                    <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number">
+                </div>
+                <div class="col-md-6">
+                    <label for="destination" class="form-label">Destination</label>
+                    <select class="form-select" id="destination">
+                        <option selected>Select a destination</option>
+                        <option value="bali">Bali</option>
+                        <option value="thailand">Thailand</option>
+                        <option value="bangkok">Bangkok</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label for="package" class="form-label">Package</label>
+                    <select class="form-select" id="package">
+                        <option selected>Select a package</option>
+                        <option value="standard">Standard</option>
+                        <option value="premium">Premium</option>
+                        <option value="luxury">Luxury</option>
+                    </select>
+                </div>
+                <div class="col-md-5">
+                    <label for="travelDate" class="form-label">Travel Date</label>
+                    <input type="date" class="form-control" id="travelDate">
+                </div>
+                <div class="col-md-7">
+                    <label for="travelers" class="form-label">Number of Travelers</label>
+                    <input type="number" class="form-control" id="travelers" placeholder="Enter number of travelers">
+                </div>
+                <div class="col-md-12">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="4" placeholder="Enter your message"></textarea>
+                </div>
+                <div class="text-center">
+                <button type="submit" class="btn btn-primary">Submit</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+        <p>Follow us on 
+            <a href="#" class="text-white">Facebook</a>, 
+            <a href="#" class="text-white">Twitter</a>, 
+            <a href="#" class="text-white">Instagram</a>
+        </p>
+        <p>Contact us: 
+            <a href="mailto:info@exploreindia.com" class="text-white">info@exploreindia.com</a>
+        </p>
+        <p>&copy; 2024 Explore India. All rights reserved.</p>
+    </div>
+    </footer>
+    <!-- <section class="bg-primary text-white py-5">
+        <div class="container text-center">
+            <h2>Join Our Travel Community</h2>
+            <p class="lead">Sign up for our newsletter to receive the latest travel tips and destination guides.</p>
+            <form class="row g-3 justify-content-center">
+                <div class="col-auto">
+                    <label for="name" class="visually-hidden">Name</label>
+                    <input type="text" class="form-control" id="name" placeholder="Enter your Name" required>
+                </div>
+                <br>
+                <div class="col-auto">
+                    <label for="email" class="visually-hidden">Email</label>
+                    <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                </div>
+                <div class="col-auto">
+                    <button type="submit" class="btn btn-light">Subscribe</button>
+                </div>
+            </form>
+        </div>
+    </section> -->
+</body>
+
+</html>
